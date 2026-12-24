@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/world.Do-UbDVw.js","assets/dallah.YgDhm_G6.js"])))=>i.map(i=>d[i]);
+import{t}from"./preload-helper.fQSIBYlE.js";var e=document.documentElement,n=document.querySelector(`[data-world]`),r=()=>e.classList.remove(`gl`,`gl-on`);if(e.classList.contains(`gl`)){let e=()=>t(()=>import(`./world.Do-UbDVw.js`).then(t=>()=>t.start(n)),[]).then(t=>{t||r()}).catch(t=>{console.warn(`3D`,t),r()});document.readyState===`complete`?setTimeout(e,450):addEventListener(`load`,()=>setTimeout(e,450),{once:!0})}
