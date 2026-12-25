@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /img/license/
 Sitemap: https://voltstore.online/sitemap.xml
